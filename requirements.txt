@@ -1,0 +1,4 @@
+PySide6-Essentials>=6.7,<7
+RapidFuzz>=3.9,<4
+pynput>=1.7.7,<2
+comtypes>=1.4,<2
